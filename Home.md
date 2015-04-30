@@ -10,3 +10,4 @@ Tools, technologies and practicies used:
 - Entity Framework code first
 - N-tier architecture
 - Test Driven Development
+- Repository Pattern
