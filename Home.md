@@ -7,7 +7,11 @@ For information:
 Tools, technologies and practicies used:
 - C# .NET
 - WPF
+- Prism
 - Entity Framework code first
 - N-tier architecture
+- Dependency Injection
 - Test Driven Development
+- Continuous Integration
 - Repository Pattern
+- MVVM Pattern
