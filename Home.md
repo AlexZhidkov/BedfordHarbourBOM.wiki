@@ -3,6 +3,7 @@ Welcome to the BedfordHarbourBOM wiki!
 For information:
 - [Product structure modeling](http://en.wikipedia.org/wiki/Product_structure_modeling)
 - [Bill of materials](http://en.wikipedia.org/wiki/Bill_of_materials)
+- [User story](http://en.wikipedia.org/wiki/User_story)
 
 Tools, technologies and practicies used:
 - C# .NET
