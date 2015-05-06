@@ -8,7 +8,8 @@ For information:
 Tools, technologies and practicies used:
 - C# .NET
 - WPF
-- Prism
+- SQL Server
+- SQL Server Reporting Services (SSRS)
 - Entity Framework code first
 - N-tier architecture
 - Dependency Injection
