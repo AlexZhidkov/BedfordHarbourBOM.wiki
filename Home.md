@@ -18,3 +18,5 @@ Tools, technologies and practicies used:
 - Continuous Integration
 - Repository Pattern
 - MVVM Pattern
+- Abstract Factory Pattern
+- Service Locator Pattern
