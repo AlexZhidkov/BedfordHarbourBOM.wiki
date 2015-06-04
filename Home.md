@@ -6,15 +6,18 @@ For information:
 - [Bill of Materials – The Basics] (http://sqlblog.com/blogs/john_paul_cook/archive/2009/11/06/bill-of-materials-the-basics.aspx)
 - [User story](http://en.wikipedia.org/wiki/User_story)
 
-Tools, technologies and practicies used:
+Tools, technologies and practices used:
 - C# .NET
 - WPF
+- WCF
 - SQL Server
 - SQL Server Reporting Services (SSRS)
 - Entity Framework code first
 - N-tier architecture
 - Dependency Injection
 - Test Driven Development
+- MEF
+- MOQ
 - Continuous Integration
 - Repository Pattern
 - MVVM Pattern
