@@ -6,6 +6,8 @@ For information:
 - [Bill of Materials – The Basics] (http://sqlblog.com/blogs/john_paul_cook/archive/2009/11/06/bill-of-materials-the-basics.aspx)
 - [User story](http://en.wikipedia.org/wiki/User_story)
 
+Base structure for this project is taken from [Pluralsight](http://www.pluralsight.com/) course [Building End-to-End Multi-Client Service Oriented Applications - Angular Edition](http://www.pluralsight.com/courses/discussion/building-multi-client-end-to-end-soa-angular)
+
 Tools, technologies and practices used:
 - C# .NET
 - WPF
