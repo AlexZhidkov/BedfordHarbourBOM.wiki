@@ -12,7 +12,7 @@ Base structure for this project is taken from [Pluralsight](http://www.pluralsig
 ![AppVeyor](http://www.appveyor.com/site/favicon.ico)  
 Continuous Integration environment:
 https://ci.appveyor.com/project/AlexZhidkov/bedfordharbourbom   
-![Logentries](https://d2rqpywgspga97.cloudfront.net/mstatic/1438192193/content/themes/logentries/images/logentries-logo.png)  
+![Logentries](https://d2rqpywgspga97.cloudfront.net/static/627ffc7/images/favicon.ico)  
 Logging environment:
 https://logentries.com/app/477b94ab#/log/1f51c51f-651e-42c0-8402-211b5797fcaf/?f=1438220220000&t=1438221420000&log_q=
 
