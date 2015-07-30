@@ -8,9 +8,12 @@ For information:
 
 Base structure for this project is taken from [Pluralsight](http://www.pluralsight.com/) course [Building End-to-End Multi-Client Service Oriented Applications - Angular Edition](http://www.pluralsight.com/courses/discussion/building-multi-client-end-to-end-soa-angular)
 
-Continuous Integration environment https://ci.appveyor.com/project/AlexZhidkov/bedfordharbourbom
-
-Logging environment https://logentries.com/app/477b94ab#/log/1f51c51f-651e-42c0-8402-211b5797fcaf/?f=1438220220000&t=1438221420000&log_q=
+Continuous Integration environment   
+![AppVeyor](http://www.appveyor.com/site/favicon.ico)
+https://ci.appveyor.com/project/AlexZhidkov/bedfordharbourbom   
+Logging environment  
+![Logentries](https://d2rqpywgspga97.cloudfront.net/mstatic/1438192193/content/themes/logentries/images/logentries-logo.png)  
+https://logentries.com/app/477b94ab#/log/1f51c51f-651e-42c0-8402-211b5797fcaf/?f=1438220220000&t=1438221420000&log_q=
 
 Tools, technologies and practices used:
 - C# .NET
